@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-24",
+  "host": "RTX 3080 Ti 12 GB",
+  "model": "GSQ-RCO IQ2_XS + Dio v3.5 r16 q8_0 LoRA + DFlash2 Q3_K_S",
+  "live_128k": {"adapter_on": {"new_code_tps": [63.2, 62.7], "accept": 0.39, "prompt_read_tps": [1132, 1130]},
+                "adapter_off": {"new_code_tps": [72.1, 71.1], "accept": 0.36, "prompt_read_tps": [1375, 1368]}},
+  "temporary_64k_both_adapters_loaded": {
+    "q8_0": {"new_code_tps": [63.9, 62.7], "prompt_read_tps": [1137, 1124]},
+    "f16": {"new_code_tps": [61.7, 61.2], "prompt_read_tps": [1167, 1162]},
+    "off": {"new_code_tps": [71.6, 71.4], "prompt_read_tps": [1366, 1357]}},
+  "gpu_while_serving_49k_prompt": {"prompt_read": {"util_pct": 100, "watts": 383}, "copy": {"util_pct": 90, "watts": 366},
+                                   "new_code": {"util_pct": 88, "watts": 371}, "power_limit_watts": 385}
+}

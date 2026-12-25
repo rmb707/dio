@@ -1,0 +1,335 @@
+{
+  "model_id": "meta-models/Muse-Glimmer-1.5-30B",
+  "dequant_receipt": {
+    "gguf_path": "/workspace/v8/models/Magnitude-Muse-Glimmer-1.5-30B-IQ2_XXS.gguf",
+    "uncensored_lora_path": "/workspace/v8/models/Muse-Glimmer-1.5-30B-Uncensored-LoRA.gguf",
+    "replaced_tensors": 418,
+    "uncensored_folded": 105,
+    "norm_parity": [
+      [
+        0,
+        0.0,
+        "shifted+1"
+      ],
+      [
+        26,
+        0.0,
+        "shifted+1"
+      ],
+      [
+        51,
+        0.0,
+        "shifted+1"
+      ]
+    ],
+    "mean_rel_err_vs_bf16": {
+      "attn_gate": 0.33012,
+      "attn_k": 0.0059,
+      "attn_output": 0.3582,
+      "attn_q": 0.33256,
+      "attn_v": 0.00607,
+      "ffn_down": 0.35291,
+      "ffn_gate": 0.38563,
+      "ffn_up": 0.38046,
+      "output.weight": 0.07246,
+      "token_embd.weight": 0.07037
+    }
+  },
+  "peft_topology": {
+    "r32": 234,
+    "r16": 78,
+    "vision": 0,
+    "kv": 0
+  },
+  "stage1_evals": [
+    {
+      "step": 0,
+      "mean_kld": 0.05525,
+      "splits": {
+        "code": 0.02752,
+        "math": 0.0288,
+        "gamedev_3d": 0.14164,
+        "general_4eff": 0.02305
+      },
+      "drop_pct": 23.1
+    },
+    {
+      "step": 60,
+      "mean_kld": 0.0545,
+      "splits": {
+        "code": 0.02683,
+        "math": 0.02812,
+        "gamedev_3d": 0.14048,
+        "general_4eff": 0.02259
+      },
+      "drop_pct": 24.15
+    },
+    {
+      "step": 120,
+      "mean_kld": 0.05391,
+      "splits": {
+        "code": 0.02649,
+        "math": 0.02786,
+        "gamedev_3d": 0.13886,
+        "general_4eff": 0.02242
+      },
+      "drop_pct": 24.97
+    }
+  ],
+  "stage2_steps": [
+    {
+      "step": 1,
+      "pass": 4,
+      "total": 8,
+      "pass_pct": 50.0,
+      "overlong": 3,
+      "repairs": 0,
+      "loss": 0.21911,
+      "anchor_kl": 0.03816
+    },
+    {
+      "step": 2,
+      "pass": 3,
+      "total": 8,
+      "pass_pct": 37.5,
+      "overlong": 5,
+      "repairs": 0,
+      "loss": 0.20086,
+      "anchor_kl": 0.03732
+    },
+    {
+      "step": 3,
+      "pass": 3,
+      "total": 8,
+      "pass_pct": 37.5,
+      "overlong": 5,
+      "repairs": 0,
+      "loss": 0.1736,
+      "anchor_kl": 0.01972
+    },
+    {
+      "step": 4,
+      "pass": 3,
+      "total": 8,
+      "pass_pct": 37.5,
+      "overlong": 4,
+      "repairs": 1,
+      "loss": 0.19235,
+      "anchor_kl": 0.0231
+    },
+    {
+      "step": 5,
+      "pass": 4,
+      "total": 8,
+      "pass_pct": 50.0,
+      "overlong": 4,
+      "repairs": 0,
+      "loss": 0.18924,
+      "anchor_kl": 0.02749
+    },
+    {
+      "step": 6,
+      "pass": 3,
+      "total": 8,
+      "pass_pct": 37.5,
+      "overlong": 5,
+      "repairs": 0,
+      "loss": 0.16821,
+      "anchor_kl": 0.06467
+    },
+    {
+      "step": 7,
+      "pass": 3,
+      "total": 8,
+      "pass_pct": 37.5,
+      "overlong": 4,
+      "repairs": 1,
+      "loss": 0.19451,
+      "anchor_kl": 0.02334
+    },
+    {
+      "step": 8,
+      "pass": 4,
+      "total": 8,
+      "pass_pct": 50.0,
+      "overlong": 4,
+      "repairs": 0,
+      "loss": 0.18188,
+      "anchor_kl": 0.02433,
+      "val": {
+        "mean_kld": 0.0545,
+        "splits": {
+          "code": 0.02677,
+          "math": 0.02808,
+          "gamedev_3d": 0.14063,
+          "general_4eff": 0.02252
+        }
+      }
+    },
+    {
+      "step": 9,
+      "pass": 2,
+      "total": 8,
+      "pass_pct": 25.0,
+      "overlong": 4,
+      "repairs": 0,
+      "loss": 0.23486,
+      "anchor_kl": 0.01708
+    },
+    {
+      "step": 10,
+      "pass": 5,
+      "total": 8,
+      "pass_pct": 62.5,
+      "overlong": 3,
+      "repairs": 0,
+      "loss": 0.21065,
+      "anchor_kl": 0.06146
+    },
+    {
+      "step": 11,
+      "pass": 1,
+      "total": 8,
+      "pass_pct": 12.5,
+      "overlong": 6,
+      "repairs": 1,
+      "loss": 0.17818,
+      "anchor_kl": 0.03158
+    },
+    {
+      "step": 12,
+      "pass": 2,
+      "total": 8,
+      "pass_pct": 25.0,
+      "overlong": 4,
+      "repairs": 2,
+      "loss": 0.20297,
+      "anchor_kl": 0.08177
+    },
+    {
+      "step": 13,
+      "pass": 2,
+      "total": 8,
+      "pass_pct": 25.0,
+      "overlong": 6,
+      "repairs": 1,
+      "loss": 0.19469,
+      "anchor_kl": 0.03044
+    },
+    {
+      "step": 14,
+      "pass": 5,
+      "total": 8,
+      "pass_pct": 62.5,
+      "overlong": 3,
+      "repairs": 0,
+      "loss": 0.17871,
+      "anchor_kl": 0.07423
+    },
+    {
+      "step": 15,
+      "pass": 4,
+      "total": 8,
+      "pass_pct": 50.0,
+      "overlong": 4,
+      "repairs": 1,
+      "loss": 0.20506,
+      "anchor_kl": 0.03944
+    },
+    {
+      "step": 16,
+      "pass": 4,
+      "total": 8,
+      "pass_pct": 50.0,
+      "overlong": 3,
+      "repairs": 0,
+      "loss": 0.18365,
+      "anchor_kl": 0.0233,
+      "val": {
+        "mean_kld": 0.05514,
+        "splits": {
+          "code": 0.027,
+          "math": 0.02828,
+          "gamedev_3d": 0.1427,
+          "general_4eff": 0.02259
+        }
+      }
+    },
+    {
+      "step": 17,
+      "pass": 3,
+      "total": 8,
+      "pass_pct": 37.5,
+      "overlong": 4,
+      "repairs": 0,
+      "loss": 0.20626,
+      "anchor_kl": 0.03172
+    },
+    {
+      "step": 18,
+      "pass": 2,
+      "total": 8,
+      "pass_pct": 25.0,
+      "overlong": 5,
+      "repairs": 1,
+      "loss": 0.15979,
+      "anchor_kl": 0.02878
+    },
+    {
+      "step": 19,
+      "pass": 4,
+      "total": 8,
+      "pass_pct": 50.0,
+      "overlong": 3,
+      "repairs": 0,
+      "loss": 0.19444,
+      "anchor_kl": 0.02548
+    },
+    {
+      "step": 20,
+      "pass": 3,
+      "total": 8,
+      "pass_pct": 37.5,
+      "overlong": 3,
+      "repairs": 0,
+      "loss": 0.19734,
+      "anchor_kl": 0.06117,
+      "val": {
+        "mean_kld": 0.05511,
+        "splits": {
+          "code": 0.02697,
+          "math": 0.02826,
+          "gamedev_3d": 0.14264,
+          "general_4eff": 0.02259
+        }
+      }
+    }
+  ],
+  "baseline_kld": {
+    "mean_kld": 0.05525,
+    "splits": {
+      "code": 0.02752,
+      "math": 0.0288,
+      "gamedev_3d": 0.14164,
+      "general_4eff": 0.02305
+    }
+  },
+  "raw_kld_ref": 0.07185,
+  "qad_only_gguf": {
+    "out_path": "/workspace/v8/Dio-30b-Unleashed-v3-QAD-only.gguf",
+    "size_mb": 177.53,
+    "pairs": 312,
+    "ranks_seen": {
+      "32": 234,
+      "16": 78
+    },
+    "export_alpha": 32.0,
+    "qtype_counts": {
+      "Q8_0": 546,
+      "F16": 78
+    },
+    "rope_unpermuted": 52
+  },
+  "qad_best_step": 120,
+  "qad_best_kld": 0.05391
+}

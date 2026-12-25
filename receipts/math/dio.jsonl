@@ -1,0 +1,60 @@
+{"id": "test/algebra/1837.json", "passed": true, "why": "5", "tokens": 755, "tps": 61.0, "wall_s": 13.07, "looped": false, "content": "\\boxed{5}"}
+{"id": "test/counting_and_probability/525.json", "passed": true, "why": "144", "tokens": 1355, "tps": 33.5, "wall_s": 41.01, "looped": false, "content": "\\boxed{144}"}
+{"id": "test/geometry/627.json", "passed": true, "why": "17", "tokens": 829, "tps": 51.2, "wall_s": 16.53, "looped": false, "content": "\\boxed{17}"}
+{"id": "test/intermediate_algebra/1994.json", "passed": true, "why": "p-q", "tokens": 840, "tps": 51.6, "wall_s": 16.63, "looped": false, "content": "\\boxed{p-q}"}
+{"id": "test/number_theory/737.json", "passed": true, "why": "284", "tokens": 756, "tps": 59.2, "wall_s": 13.19, "looped": false, "content": "The proper divisors of $284 = 2^2 \\cdot 71$ are $1, 2, 4, 71, 142$, whose sum is $220$. The proper divisors of $220$ are $1, 2, 4, 5, 10, 11, 20, 22, 44, 55, 110$, whose sum is $284$.\n\n\\boxed{284}"}
+{"id": "test/prealgebra/1139.json", "passed": true, "why": "4", "tokens": 2772, "tps": 37.6, "wall_s": 74.2, "looped": false, "content": "\\boxed{4}"}
+{"id": "test/precalculus/927.json", "passed": false, "why": "got=90 exp=90^\\circ", "tokens": 804, "tps": 53.1, "wall_s": 15.51, "looped": false, "content": "\\boxed{90}"}
+{"id": "test/algebra/2193.json", "passed": false, "why": "got=5 exp=x=5", "tokens": 628, "tps": 47.2, "wall_s": 14.19, "looped": false, "content": "\\boxed{5}"}
+{"id": "test/counting_and_probability/134.json", "passed": true, "why": "720", "tokens": 1312, "tps": 37.3, "wall_s": 35.57, "looped": false, "content": "\\boxed{720}"}
+{"id": "test/geometry/353.json", "passed": true, "why": "\\sqrt{5}", "tokens": 417, "tps": 48.7, "wall_s": 8.98, "looped": false, "content": "\\boxed{\\sqrt{5}}"}
+{"id": "test/intermediate_algebra/1197.json", "passed": true, "why": "\\frac{3}{56}", "tokens": 2630, "tps": 53.6, "wall_s": 49.54, "looped": false, "content": "\\boxed{\\frac{3}{56}}"}
+{"id": "test/number_theory/1055.json", "passed": true, "why": "203", "tokens": 1406, "tps": 40.6, "wall_s": 35.0, "looped": false, "content": "\\boxed{203}"}
+{"id": "test/prealgebra/1302.json", "passed": false, "why": "got=11\\sqrt{2} exp=11\\sqrt2", "tokens": 374, "tps": 37.3, "wall_s": 10.36, "looped": false, "content": "\\boxed{11\\sqrt{2}}"}
+{"id": "test/precalculus/990.json", "passed": true, "why": "6-5i", "tokens": 767, "tps": 60.4, "wall_s": 13.18, "looped": false, "content": "\\boxed{6-5i}"}
+{"id": "test/algebra/2427.json", "passed": true, "why": "10", "tokens": 744, "tps": 51.3, "wall_s": 15.45, "looped": false, "content": "\\boxed{10}"}
+{"id": "test/counting_and_probability/119.json", "passed": true, "why": "-125", "tokens": 693, "tps": 53.0, "wall_s": 13.45, "looped": false, "content": "\\boxed{-125}"}
+{"id": "test/geometry/183.json", "passed": false, "why": "got=145 exp=145^\\circ", "tokens": 2437, "tps": 46.0, "wall_s": 53.32, "looped": false, "content": "\\boxed{145}"}
+{"id": "test/intermediate_algebra/1388.json", "passed": false, "why": "got=-2,1 exp=1,-2", "tokens": 1474, "tps": 56.1, "wall_s": 26.63, "looped": false, "content": "\\boxed{-2,1}"}
+{"id": "test/number_theory/516.json", "passed": false, "why": "got=2516 exp=2516_8", "tokens": 951, "tps": 51.5, "wall_s": 18.8, "looped": false, "content": "\\boxed{2516}"}
+{"id": "test/prealgebra/1558.json", "passed": true, "why": "1.25", "tokens": 478, "tps": 54.0, "wall_s": 9.24, "looped": false, "content": "The south displacement is $\\frac12+\\frac12=1$ mile and the east displacement is $\\frac34$ mile, so the direct distance is $\\sqrt{1^2+\\left(\\frac34\\right)^2}=\\frac54=1.25$.\n\n$\\boxed{1.25}$"}
+{"id": "test/precalculus/1199.json", "passed": true, "why": "\\pi", "tokens": 5755, "tps": 36.9, "wall_s": 156.52, "looped": false, "content": "\\boxed{\\pi}"}
+{"id": "test/algebra/1072.json", "passed": true, "why": "\\frac{243}{625}", "tokens": 524, "tps": 57.4, "wall_s": 9.48, "looped": false, "content": "\\boxed{\\frac{243}{625}}"}
+{"id": "test/counting_and_probability/1114.json", "passed": true, "why": "\\frac{11}{36}", "tokens": 509, "tps": 46.8, "wall_s": 11.24, "looped": false, "content": "\\boxed{\\frac{11}{36}}"}
+{"id": "test/geometry/283.json", "passed": true, "why": "8", "tokens": 1455, "tps": 52.0, "wall_s": 28.54, "looped": false, "content": "\\boxed{8}"}
+{"id": "test/intermediate_algebra/1454.json", "passed": true, "why": "70\\sqrt{2}", "tokens": 1470, "tps": 53.0, "wall_s": 28.05, "looped": false, "content": "\\boxed{70\\sqrt{2}}"}
+{"id": "test/number_theory/357.json", "passed": true, "why": "21", "tokens": 602, "tps": 61.8, "wall_s": 10.07, "looped": false, "content": "\\boxed{21}"}
+{"id": "test/prealgebra/1388.json", "passed": true, "why": "83", "tokens": 324, "tps": 54.7, "wall_s": 6.27, "looped": false, "content": "\\boxed{83}"}
+{"id": "test/precalculus/675.json", "passed": true, "why": "4", "tokens": 782, "tps": 48.7, "wall_s": 16.37, "looped": false, "content": "\\boxed{4}"}
+{"id": "test/algebra/305.json", "passed": true, "why": "5", "tokens": 442, "tps": 51.7, "wall_s": 8.91, "looped": false, "content": "\\boxed{5}"}
+{"id": "test/counting_and_probability/377.json", "passed": true, "why": "\\frac{448}{15625}", "tokens": 750, "tps": 49.2, "wall_s": 15.57, "looped": false, "content": "\\boxed{\\frac{448}{15625}}"}
+{"id": "test/geometry/1140.json", "passed": true, "why": "\\frac{3840}{289}", "tokens": 755, "tps": 42.0, "wall_s": 18.4, "looped": false, "content": "\\boxed{\\frac{3840}{289}}"}
+{"id": "test/intermediate_algebra/956.json", "passed": true, "why": "(6,31,-1)", "tokens": 2338, "tps": 71.3, "wall_s": 33.2, "looped": false, "content": "\\boxed{(6,31,-1)}"}
+{"id": "test/number_theory/753.json", "passed": true, "why": "13", "tokens": 708, "tps": 47.2, "wall_s": 15.35, "looped": false, "content": "\\boxed{13}"}
+{"id": "test/prealgebra/951.json", "passed": true, "why": "12", "tokens": 418, "tps": 57.3, "wall_s": 7.64, "looped": false, "content": "\\boxed{12}"}
+{"id": "test/precalculus/1146.json", "passed": true, "why": "\\frac{35}{64}", "tokens": 1824, "tps": 64.8, "wall_s": 28.57, "looped": false, "content": "\\boxed{\\frac{35}{64}}"}
+{"id": "test/algebra/187.json", "passed": true, "why": "3", "tokens": 641, "tps": 38.4, "wall_s": 17.04, "looped": false, "content": "\\boxed{3}"}
+{"id": "test/counting_and_probability/430.json", "passed": true, "why": "\\frac{1}{3}", "tokens": 1532, "tps": 45.2, "wall_s": 34.32, "looped": false, "content": "\\boxed{\\frac{1}{3}}"}
+{"id": "test/geometry/172.json", "passed": true, "why": "8", "tokens": 1662, "tps": 49.1, "wall_s": 34.22, "looped": false, "content": "\\boxed{8}"}
+{"id": "test/intermediate_algebra/279.json", "passed": true, "why": "10", "tokens": 1352, "tps": 47.5, "wall_s": 28.92, "looped": false, "content": "\\boxed{10}"}
+{"id": "test/number_theory/1257.json", "passed": true, "why": "204_5", "tokens": 774, "tps": 46.2, "wall_s": 17.12, "looped": false, "content": "\\boxed{204_5}"}
+{"id": "test/prealgebra/1233.json", "passed": false, "why": "got=10\\% exp=10", "tokens": 1007, "tps": 37.9, "wall_s": 27.0, "looped": false, "content": "\\boxed{10\\%}"}
+{"id": "test/precalculus/1313.json", "passed": true, "why": "46", "tokens": 1814, "tps": 38.5, "wall_s": 47.54, "looped": false, "content": "Let $a=\\tan 53^\\circ$, $b=\\tan 81^\\circ$, $t=\\tan x^\\circ$. Then $abt=a+b+t$, so $t(ab-1)=a+b$. Hence $t=\\frac{a+b}{ab-1}=-\\tan(53^\\circ+81^\\circ)=-\\tan134^\\circ=\\tan46^\\circ$. Thus $x=46$.\n\n\\boxed{46}"}
+{"id": "test/algebra/2253.json", "passed": true, "why": "\\frac{3\\sqrt{3}}{4}", "tokens": 629, "tps": 50.4, "wall_s": 12.84, "looped": false, "content": "\\boxed{\\frac{3\\sqrt{3}}{4}}"}
+{"id": "test/counting_and_probability/159.json", "passed": true, "why": "28800", "tokens": 1399, "tps": 36.1, "wall_s": 39.14, "looped": false, "content": "\\boxed{28800}"}
+{"id": "test/geometry/880.json", "passed": false, "why": "got=2\\sqrt{106} exp=2\\sqrt{113}", "tokens": 6128, "tps": 40.1, "wall_s": 153.43, "looped": false, "content": "\\boxed{2\\sqrt{106}}"}
+{"id": "test/intermediate_algebra/207.json", "passed": true, "why": "-1", "tokens": 572, "tps": 51.3, "wall_s": 11.55, "looped": false, "content": "\\boxed{-1}"}
+{"id": "test/number_theory/156.json", "passed": true, "why": "13", "tokens": 601, "tps": 48.2, "wall_s": 12.82, "looped": false, "content": "\\boxed{13}"}
+{"id": "test/prealgebra/1646.json", "passed": true, "why": "80", "tokens": 3711, "tps": 40.5, "wall_s": 92.2, "looped": false, "content": "\\boxed{80}"}
+{"id": "test/precalculus/44.json", "passed": false, "why": "got=120 exp=120^\\circ", "tokens": 1219, "tps": 51.0, "wall_s": 24.42, "looped": false, "content": "\\boxed{120}"}
+{"id": "test/algebra/2700.json", "passed": true, "why": "\\frac{3}{2}", "tokens": 1527, "tps": 45.4, "wall_s": 34.09, "looped": false, "content": "\\boxed{\\frac{3}{2}}"}
+{"id": "test/counting_and_probability/230.json", "passed": true, "why": "\\frac{2}{21}", "tokens": 1536, "tps": 44.0, "wall_s": 35.3, "looped": false, "content": "\\boxed{\\frac{2}{21}}"}
+{"id": "test/geometry/702.json", "passed": true, "why": "160", "tokens": 2400, "tps": 43.4, "wall_s": 56.04, "looped": false, "content": "\\boxed{160}"}
+{"id": "test/intermediate_algebra/47.json", "passed": true, "why": "(-2,1)", "tokens": 908, "tps": 59.4, "wall_s": 15.64, "looped": false, "content": "\\boxed{(-2,1)}"}
+{"id": "test/number_theory/978.json", "passed": true, "why": "7", "tokens": 766, "tps": 41.5, "wall_s": 18.77, "looped": false, "content": "\\boxed{7}"}
+{"id": "test/prealgebra/1297.json", "passed": true, "why": "9", "tokens": 449, "tps": 46.4, "wall_s": 10.1, "looped": false, "content": "\\boxed{9}"}
+{"id": "test/precalculus/986.json", "passed": true, "why": "144", "tokens": 1194, "tps": 42.9, "wall_s": 28.29, "looped": false, "content": "\\boxed{144}"}
+{"id": "test/algebra/893.json", "passed": true, "why": "-1", "tokens": 619, "tps": 68.5, "wall_s": 9.36, "looped": false, "content": "\\boxed{-1}"}
+{"id": "test/counting_and_probability/803.json", "passed": true, "why": "\\frac{1}{4}", "tokens": 526, "tps": 53.1, "wall_s": 10.26, "looped": false, "content": "\\boxed{\\frac{1}{4}}"}
+{"id": "test/geometry/547.json", "passed": true, "why": "54", "tokens": 2382, "tps": 39.0, "wall_s": 61.43, "looped": false, "content": "\\boxed{54}"}
+{"id": "test/intermediate_algebra/1849.json", "passed": true, "why": "501", "tokens": 2312, "tps": 43.5, "wall_s": 53.49, "looped": false, "content": "\\boxed{501}"}

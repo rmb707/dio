@@ -1,0 +1,100 @@
+{
+  "model_id": "meta-models/Muse-Glimmer-1.5-30B",
+  "dequant_receipt": {
+    "gguf_path": "/workspace/v8/models/Magnitude-Muse-Glimmer-1.5-30B-IQ2_XXS.gguf",
+    "uncensored_lora_path": "/workspace/v8/models/Muse-Glimmer-1.5-30B-Uncensored-LoRA.gguf",
+    "replaced_tensors": 418,
+    "uncensored_folded": 105,
+    "norm_parity": [
+      [
+        0,
+        0.0,
+        "shifted+1"
+      ],
+      [
+        26,
+        0.0,
+        "shifted+1"
+      ],
+      [
+        51,
+        0.0,
+        "shifted+1"
+      ]
+    ],
+    "mean_rel_err_vs_bf16": {
+      "attn_gate": 0.33012,
+      "attn_k": 0.0059,
+      "attn_output": 0.3582,
+      "attn_q": 0.33256,
+      "attn_v": 0.00607,
+      "ffn_down": 0.35291,
+      "ffn_gate": 0.38563,
+      "ffn_up": 0.38046,
+      "output.weight": 0.07246,
+      "token_embd.weight": 0.07037
+    }
+  },
+  "peft_topology": {
+    "r32": 234,
+    "r16": 78,
+    "vision": 0,
+    "kv": 0
+  },
+  "stage1_evals": [
+    {
+      "step": 0,
+      "mean_kld": 0.07185,
+      "splits": {
+        "code": 0.03421,
+        "math": 0.03367,
+        "gamedev_3d": 0.19305,
+        "general_4eff": 0.02646
+      },
+      "drop_pct": 0.0
+    },
+    {
+      "step": 75,
+      "mean_kld": 0.06048,
+      "splits": {
+        "code": 0.02941,
+        "math": 0.03024,
+        "gamedev_3d": 0.15804,
+        "general_4eff": 0.02424
+      },
+      "drop_pct": 15.82
+    },
+    {
+      "step": 150,
+      "mean_kld": 0.05679,
+      "splits": {
+        "code": 0.02795,
+        "math": 0.02902,
+        "gamedev_3d": 0.14687,
+        "general_4eff": 0.02334
+      },
+      "drop_pct": 20.96
+    },
+    {
+      "step": 180,
+      "mean_kld": 0.05525,
+      "splits": {
+        "code": 0.02752,
+        "math": 0.0288,
+        "gamedev_3d": 0.14164,
+        "general_4eff": 0.02305
+      },
+      "drop_pct": 23.1
+    }
+  ],
+  "stage2_steps": [],
+  "baseline_kld": {
+    "mean_kld": 0.07185,
+    "splits": {
+      "code": 0.03421,
+      "math": 0.03367,
+      "gamedev_3d": 0.19305,
+      "general_4eff": 0.02646
+    }
+  }
+}

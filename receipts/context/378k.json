@@ -1,0 +1,56 @@
+{
+ "aim_tokens": 390000,
+ "url": "http://127.0.0.1:8090",
+ "models": {
+  "id": "glimmer",
+  "context_length": 393216,
+  "n_ctx_train": 1048576,
+  "ftype": "IQ2_XS - 2.3125 bpw"
+ },
+ "planted": [
+  {
+   "marker": "ALPHA",
+   "fact": "primary_grid_stride = 4096, thermal_ceiling_w = 385",
+   "chunk": 315,
+   "of": 3152
+  },
+  {
+   "marker": "BRAVO",
+   "fact": "coolant_loop_id = KX-2214, reserve_fraction = 0.173",
+   "chunk": 1576,
+   "of": 3152
+  },
+  {
+   "marker": "CHARLIE",
+   "fact": "audit_beacon_hex = 9F3C77, retry_window_ms = 864",
+   "chunk": 2836,
+   "of": 3152
+  }
+ ],
+ "started_utc": "2026-12-24T11:39:56Z",
+ "prompt_tokens": 378537,
+ "completion_tokens": 152,
+ "wall_s": 562.4,
+ "prefill_tps": 685.7,
+ "prefill_ms": 552005.2,
+ "decode_tps": 16.1,
+ "recall": {
+  "ALPHA": true,
+  "BRAVO": true,
+  "CHARLIE": true
+ },
+ "recall_pass": true,
+ "finish_reason": "stop",
+ "answer": "ALPHA: primary_grid_stride = 4096, thermal_ceiling_w = 385\nBRAVO: coolant_loop_id = KX-2214, reserve_fraction = 0.173\nCHARLIE: audit_beacon_hex = 9F3C77, retry_window_ms = 864",
+ "vram_free_mib": {
+  "after_load": 1133,
+  "min_during_run": 1125,
+  "gate": 1024
+ },
+ "over_window_check": {
+  "request_tokens": 407697,
+  "http": 400,
+  "error": "exceed_context_size_error",
+  "health_after": "ok"
+ }
+}

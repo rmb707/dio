@@ -1,0 +1,270 @@
+{
+  "model": "glimmer",
+  "endpoints": [
+    "http://127.0.0.1:8090/v1/chat/completions",
+    "http://127.0.0.1:8090/v1/chat/completions"
+  ],
+  "effort": "high",
+  "sampling": "server_default",
+  "timestamp": "2026-12-23T18:48:19Z",
+  "completed_tasks": 12,
+  "total_tasks": 12,
+  "avg_score_pct": 96.72,
+  "full_pass_count": 10,
+  "tasks": [
+    {
+      "id": "01_godot4_controller",
+      "score": 1.0,
+      "meta": {
+        "wall_s": 76.84,
+        "decode_tps": 49.0,
+        "tokens": 3727,
+        "rc_chars": 12481,
+        "ans_chars": 2435,
+        "finish": "stop",
+        "endpoint": "http://127.0.0.1:8090/v1/chat/completions"
+      },
+      "notes": [
+        "PASS: extends CharacterBody3D",
+        "PASS: uses _physics_process",
+        "PASS: Godot 4 parameterless move_and_slide()",
+        "PASS: coyote timer tracked",
+        "PASS: jump buffer tracked",
+        "PASS: variable jump cut on release",
+        "PASS: no Godot 3 KinematicBody/Vector3.UP arg",
+        "PASS: substantial complete code"
+      ]
+    },
+    {
+      "id": "02_godot4_water_shader",
+      "score": 1.0,
+      "meta": {
+        "wall_s": 219.23,
+        "decode_tps": 46.6,
+        "tokens": 10172,
+        "rc_chars": 30986,
+        "ans_chars": 6357,
+        "finish": "stop",
+        "endpoint": "http://127.0.0.1:8090/v1/chat/completions"
+      },
+      "notes": [
+        "PASS: shader_type spatial",
+        "PASS: hint_depth_texture (Godot 4)",
+        "PASS: void vertex()",
+        "PASS: void fragment()",
+        "PASS: Gerstner or multi-wave displacement",
+        "PASS: Fresnel term",
+        "PASS: depth absorption / INV_PROJECTION_MATRIX",
+        "PASS: no legacy DEPTH_TEXTURE builtin"
+      ]
+    },
+    {
+      "id": "03_wgsl_pbr_shader",
+      "score": 1.0,
+      "meta": {
+        "wall_s": 97.35,
+        "decode_tps": 56.6,
+        "tokens": 5491,
+        "rc_chars": 13669,
+        "ans_chars": 3097,
+        "finish": "stop",
+        "endpoint": "http://127.0.0.1:8090/v1/chat/completions"
+      },
+      "notes": [
+        "PASS: @fragment entry point",
+        "PASS: @group and @binding declarations",
+        "PASS: WGSL types (vec3<f32>/vec3f/f32)",
+        "PASS: no GLSL syntax leaks (vec3()/uniform/gl_FragColor)",
+        "PASS: GGX distribution function",
+        "PASS: Schlick Fresnel",
+        "PASS: Smith geometry term",
+        "PASS: ACES tone mapping"
+      ]
+    },
+    {
+      "id": "04_threejs_voxel_city",
+      "score": 1.0,
+      "meta": {
+        "wall_s": 67.31,
+        "decode_tps": 46.9,
+        "tokens": 3135,
+        "rc_chars": 8020,
+        "ans_chars": 4336,
+        "finish": "stop",
+        "endpoint": "http://127.0.0.1:8090/v1/chat/completions"
+      },
+      "notes": [
+        "PASS: valid JS/ESM syntax (node --check)",
+        "PASS: uses THREE.InstancedMesh",
+        "PASS: updates instanceMatrix / setMatrixAt",
+        "PASS: procedural canvas texture",
+        "PASS: shadows configured (PCFSoftShadowMap/castShadow)",
+        "PASS: resize handler",
+        "PASS: requestAnimationFrame loop",
+        "PASS: substantial implementation"
+      ]
+    },
+    {
+      "id": "05_roblox_luau_combat",
+      "score": 1.0,
+      "meta": {
+        "wall_s": 96.73,
+        "decode_tps": 43.1,
+        "tokens": 4149,
+        "rc_chars": 15484,
+        "ans_chars": 2373,
+        "finish": "stop",
+        "endpoint": "http://127.0.0.1:8090/v1/chat/completions"
+      },
+      "notes": [
+        "PASS: --!strict header",
+        "PASS: Luau type annotations",
+        "PASS: Workspace:Raycast + RaycastParams",
+        "PASS: server-side cooldown check",
+        "PASS: server-side range/distance validation",
+        "PASS: RemoteEvent OnServerEvent",
+        "PASS: never trusts client damage parameter",
+        "PASS: no deprecated workspace:FindPartOnRay"
+      ]
+    },
+    {
+      "id": "06_rust_fixed_timestep",
+      "score": 1.0,
+      "meta": {
+        "wall_s": 36.19,
+        "decode_tps": 66.1,
+        "tokens": 2368,
+        "rc_chars": 5620,
+        "ans_chars": 3335,
+        "finish": "stop",
+        "endpoint": "http://127.0.0.1:8090/v1/chat/completions"
+      },
+      "notes": [
+        "PASS: struct FixedTimestep / Clock",
+        "PASS: max frame dt clamp (spiral-of-death guard)",
+        "PASS: while accumulator >= fixed_dt loop",
+        "PASS: interpolation alpha = accumulator / fixed_dt",
+        "PASS: unit test (#[test] or fn test_)",
+        "PASS: zero heap allocations in step (no Vec::new in loop)",
+        "PASS: pub fn / impl block"
+      ]
+    },
+    {
+      "id": "07_blender_bpy_pillar",
+      "score": 0.857,
+      "meta": {
+        "wall_s": 440.78,
+        "decode_tps": 53.7,
+        "tokens": 23646,
+        "rc_chars": 71149,
+        "ans_chars": 7551,
+        "finish": "stop",
+        "endpoint": "http://127.0.0.1:8090/v1/chat/completions"
+      },
+      "notes": [
+        "PASS: valid Python AST",
+        "PASS: imports bpy and bmesh",
+        "FAIL: uses bmesh bevel/extrude ops",
+        "PASS: creates Principled BSDF material",
+        "PASS: UV unwrap or UV layer",
+        "PASS: clean bmesh free()",
+        "PASS: substantial modular geometry"
+      ]
+    },
+    {
+      "id": "08_bugfix_gdscript",
+      "score": 1.0,
+      "meta": {
+        "wall_s": 39.48,
+        "decode_tps": 63.5,
+        "tokens": 2467,
+        "rc_chars": 8266,
+        "ans_chars": 808,
+        "finish": "stop",
+        "endpoint": "http://127.0.0.1:8090/v1/chat/completions"
+      },
+      "notes": [
+        "PASS: decrements/resets coyote_timer properly",
+        "PASS: consumes jump_buffer_timer on jump",
+        "PASS: prevents dash-cooldown negative/re-entry",
+        "PASS: fixes air_jumps reset only on floor",
+        "PASS: calls move_and_slide() once cleanly"
+      ]
+    },
+    {
+      "id": "09_bugfix_tbn_shader",
+      "score": 1.0,
+      "meta": {
+        "wall_s": 44.81,
+        "decode_tps": 45.6,
+        "tokens": 2027,
+        "rc_chars": 7070,
+        "ans_chars": 322,
+        "finish": "stop",
+        "endpoint": "http://127.0.0.1:8090/v1/chat/completions"
+      },
+      "notes": [
+        "PASS: uses normal/inverse-transpose matrix for N",
+        "PASS: Gram-Schmidt re-orthogonalization T - dot(T,N)*N",
+        "PASS: computes bitangent via cross(N, T) * tangent.w",
+        "PASS: unpacks tangent-space normal * 2.0 - 1.0"
+      ]
+    },
+    {
+      "id": "10_bugfix_threejs_leak",
+      "score": 1.0,
+      "meta": {
+        "wall_s": 39.13,
+        "decode_tps": 43.0,
+        "tokens": 1664,
+        "rc_chars": 7014,
+        "ans_chars": 557,
+        "finish": "stop",
+        "endpoint": "http://127.0.0.1:8090/v1/chat/completions"
+      },
+      "notes": [
+        "PASS: sets instanceMatrix.needsUpdate = true",
+        "PASS: disposes geometry & material on teardown",
+        "PASS: reuses shared scratch Object3D/Matrix4 (no alloc per frame)",
+        "PASS: updates bounding sphere or disables wrong frustum cull"
+      ]
+    },
+    {
+      "id": "11_math_3d_intercept",
+      "score": 0.75,
+      "meta": {
+        "wall_s": 81.43,
+        "decode_tps": 42.5,
+        "tokens": 3443,
+        "rc_chars": 10347,
+        "ans_chars": 1173,
+        "finish": "stop",
+        "endpoint": "http://127.0.0.1:8090/v1/chat/completions"
+      },
+      "notes": [
+        "PASS: case 0 t=2.1822 err=0.00e+00",
+        "PASS: case 1 t=1.2854 err=8.14e-15",
+        "FAIL: case 2 returned None",
+        "PASS: impossible case -> None"
+      ]
+    },
+    {
+      "id": "12_ai_spatial_boids",
+      "score": 1.0,
+      "meta": {
+        "wall_s": 84.68,
+        "decode_tps": 48.6,
+        "tokens": 4086,
+        "rc_chars": 12211,
+        "ans_chars": 3859,
+        "finish": "stop",
+        "endpoint": "http://127.0.0.1:8090/v1/chat/completions"
+      },
+      "notes": [
+        "PASS: spatial query exact match",
+        "PASS: separation increases distance",
+        "PASS: speed clamped"
+      ]
+    }
+  ]
+}
