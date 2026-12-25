@@ -1,6 +1,6 @@
 # How Dio 3.5 was made
 
-The code, the kernels and the raw results behind [Dio 3.5 Unleashed](https://huggingface.co/rmb707/Dio-3.5-Unleashed), a 30B model for game work that runs on one 12 GB graphics card.
+The code, the kernels and the raw results behind [Dio 3.5 Unleashed](https://huggingface.co/rmb707/Dio-3.5-Unleashed), a 30B model for game work that runs on one 12 GB graphics card. The same story with pictures is on [norfbay.ai](https://norfbay.ai/results/making).
 
 ## The short version
 
@@ -25,7 +25,7 @@ The training text itself is not here, so the first two scripts show what we did 
 
 ## The kernels
 
-For NVIDIA cards of the RTX 30 series (`sm_86`). The patch applies to llama.cpp `1e448e4` and to `b13707`. We built and use it on Windows with CUDA 13.5, and have not built it on Linux.
+For NVIDIA cards of the RTX 30 series (`sm_86`). The patch applies to llama.cpp `1e448e4` and to `b13707`. [GitHub builds it](https://github.com/rmb707/dio/actions/workflows/engine.yml) for Windows and Linux with CUDA 13.5, with and without our kernels, and you can download the results there when you are signed in. We use it on Windows. The Linux build compiles, but we have not run it on a card yet.
 
 ```bash
 git clone https://github.com/ggml-org/llama.cpp && cd llama.cpp && git checkout 1e448e4
@@ -33,7 +33,18 @@ git apply ../engine/llama-cpp-rtx30.patch
 cmake -B build -DGGML_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES=86 && cmake --build build --config Release
 ```
 
-The first two of the six were measured on their own, with an older base, a draft model and the same settings on one RTX 3080 Ti: 121.8 to 148.6 tokens a second after a text of 10,185 tokens (+22%), and 94.9 to 118.5 after 40,235 (+25%).
+Dio 3.5 on one RTX 3080 Ti, both engines from that workflow, in tokens a second:
+
+| | Stock | Our kernels | |
+|---|---|---|---|
+| Short question | 42 | 45 | +8% |
+| After 7,000 tokens of code | 40 | 41 | +4% |
+| Short question, with the draft model | 44 | 49 | +13% |
+| After 7,000 tokens of code, with the draft model | 48 | 57 | +17% |
+
+These are medians. The first two rows are the ones to trust: six runs each, with the engines taking turns. With the draft model there are three runs each, the text differs from run to run, and so does the number of good guesses, so a part of that gain is luck. The runs are in `receipts/speed/kernels.json`, and the [model page](https://huggingface.co/rmb707/Dio-3.5-Unleashed#how-fast-he-writes) has the settings.
+
+**Corrected on December 24, 2026:** this page used to say 22% and 25%. In that test the two engines had written different texts, and the draft model guessed better in ours. For each pass of the big model, our engine was 4% faster in one text and 5% slower in the other.
 
 ## Honest limits
 
