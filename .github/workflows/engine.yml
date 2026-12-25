@@ -1,0 +1,58 @@
+name: engine
+# Builds llama.cpp for RTX 30 cards with and without our kernels, from the same commit, so the two can be compared.
+on:
+  workflow_dispatch:
+  push:
+    paths: [engine/**, .github/workflows/engine.yml]
+permissions:
+  contents: read
+env:
+  LLAMA: 1e448e40528a2b5fa5bf346a731a46a954f536a8
+  FLAGS: -G Ninja -DCMAKE_BUILD_TYPE=Release -DGGML_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES=86 -DGGML_NATIVE=OFF -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON -DGGML_BMI2=ON -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_EXAMPLES=OFF
+jobs:
+  linux:
+    strategy:
+      fail-fast: false
+      matrix:
+        kernels: [ours, stock]
+    runs-on: ubuntu-24.04
+    container: nvidia/cuda:13.5.0-devel-ubuntu24.04
+    steps:
+      - run: apt-get update && apt-get install -y --no-install-recommends git build-essential cmake ninja-build libssl-dev ca-certificates
+      - uses: actions/checkout@v6
+        with: { path: dio }
+      - uses: actions/checkout@v6
+        with: { repository: ggml-org/llama.cpp, ref: '${{ env.LLAMA }}', path: llama }
+      - if: matrix.kernels == 'ours'
+        run: cd llama && git config --global --add safe.directory '*' && git apply --verbose ../dio/engine/llama-cpp-rtx30.patch
+      - run: cd llama && cmake -B build $FLAGS && cmake --build build -j $(nproc) --target llama-server llama-bench
+      - run: ls -la llama/build/bin | head -40
+      - uses: actions/upload-artifact@v7
+        with: { name: 'engine-linux-${{ matrix.kernels }}', path: llama/build/bin }
+  windows:
+    strategy:
+      fail-fast: false
+      matrix:
+        kernels: [ours, stock]
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v6
+        with: { path: dio }
+      - uses: actions/checkout@v6
+        with: { repository: ggml-org/llama.cpp, ref: '${{ env.LLAMA }}', path: llama }
+      - if: matrix.kernels == 'ours'
+        run: cd llama; git apply --verbose --ignore-whitespace ../dio/engine/llama-cpp-rtx30.patch
+      - uses: ./llama/.github/actions/windows-setup-cuda
+        with: { cuda_version: '13.5', cuda_arch: x64 }
+      - run: choco install ninja -y
+      - shell: cmd
+        run: |
+          call "C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\Build\vcvarsall.bat" x64
+          cd llama
+          cmake -B build %FLAGS% -DLLAMA_BUILD_BORINGSSL=ON
+          cmake --build build -j %NUMBER_OF_PROCESSORS% --target llama-server llama-bench
+      - run: |
+          Copy-Item "$env:CUDA_PATH\bin\x64\cudart64_*.dll","$env:CUDA_PATH\bin\x64\cublas64_*.dll","$env:CUDA_PATH\bin\x64\cublasLt64_*.dll","$env:CUDA_PATH\bin\cudart64_*.dll","$env:CUDA_PATH\bin\cublas64_*.dll","$env:CUDA_PATH\bin\cublasLt64_*.dll" llama\build\bin -ErrorAction SilentlyContinue
+          Get-ChildItem llama\build\bin | Select-Object Name, Length
+      - uses: actions/upload-artifact@v7
+        with: { name: 'engine-windows-${{ matrix.kernels }}', path: llama/build/bin }
